@@ -7,6 +7,7 @@ Count how many attempts the player took
 
 Why good? Uses loops + if-elif-else + variables very well."""
 import random
+
 print(35*"=")
 print("||__RANDOM_NUMBER_GUESSING_GAME__||")
 print("||*************RULE**************||")
@@ -15,7 +16,7 @@ print("||||||||||-------10-------|||||||||")
 print(35*"=")
 secret_number = random.randint(1,20)
 attempt = 0;
-for i in range(1,10):
+for attempt in range(1,10):
   number = int(input("Enter the number: "))
   attempt += 1
   

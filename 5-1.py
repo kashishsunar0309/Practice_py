@@ -10,12 +10,12 @@ print(car == 'audi')
 evaluates to True or False.
 • Create at least 10 tests. Have at least 5 tests evaluate to True and another 
 5 tests evaluate to False."""
-vechile = "bus"
-if (vechile == "bus"):
+vehicle = "bus"
+if (vehicle == "bus"):
   print("You predit True. ")
 else:
   print("You predit False.")
-if (vechile == "car"):
+if (vehicle == "car"):
   print("You predit True. ")
 else:
   print("You predit False.")
@@ -27,15 +27,15 @@ print(name == "kashish")
 age = 18
 age_0 = 25
 print(age >= 18 and age_0 >= 18)
-vechiles = ["car","plane","train"]
-print("car" in vechiles)
-print("motorcycle" not in vechiles)
+vehicles = ["car","plane","train"]
+print("car" in vehicles)
+print("motorcycle" not in vehicles)
 #False Statement
 print(age < 8)
 print(age == 14 or age_0 <= 20)
-print(name == "Ashish")
-print("bicycle" in vechiles)
-print("plane" not in vechiles)
+print(name == "shish")
+print("bicycle" in vehicles)
+print("plane" not in vehicles)
 """5-2. More Conditional Tests: You don’t have to limit the number of tests you cre
 ate to 10. If you want to try more comparisons, write more tests and add them 
 to conditional_tests.py. Have at least one True and one False result for each of 
@@ -64,7 +64,7 @@ else:
 if num <= 18:
   print("you can play hintdentseek. ")
 else:
-  print("No you cann't")
+  print("No you cannt")
 if num == 18:
   print("you predict True.")
 else:
@@ -77,6 +77,6 @@ if (num >= 18 and num <=40):
   print("You are young ")
 else:
   print("you are kid or old. ")
-vechile_0 = ["car","plane","train"]
-print("car" in vechile_0)
-print("motorcycle" not in vechile_0)
+vehicle_0 = ["car","plane","train"]
+print("car" in vehicle_0)
+print("motorcycle" not in vehicle_0)
