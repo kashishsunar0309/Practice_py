@@ -57,3 +57,31 @@ for city, info in cities.items():
     for key, value in info.items():
         print(f"{key.title()}: {value}")
     print()
+    
+#6-12. Extensions: We’re now working with examples that are complex enough 
+#that they can be extended in any number of ways. Use one of the example pro
+#grams from this chapter, and extend it by adding new keys and values, chang
+#ing the context of the program, or improving the formatting of the output.
+cities = {
+    'Bangalore': {
+        'country': 'India',
+        'population': 13600000,
+        'language': 'Kannada, English',
+    },
+    'Washington': {
+        'country': 'USA',
+        'population': 700000,
+        'language': 'English',
+    },
+    'Berlin': {
+        'country': 'Germany',
+        'population': 3700000,
+        'language': 'German',
+    },
+}
+
+for city, info in cities.items():
+    print(f"The city is {city}:")
+    for key, value in info.items():
+        print(f"{key.title()}: {value}")
+    print()
