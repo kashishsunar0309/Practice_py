@@ -28,3 +28,32 @@ favorite_number = {
 #    print(number, favorite_number[number])
 for name, number in favorite_number.items():
     print(f"{name.title()}'s favorite number is {number}.")
+    
+#6-11. Cities: Make a dictionary called cities. Use the names of three cities as 
+#keys in your dictionary. Create a dictionary of information about each city and 
+#include the country that the city is in, its approximate population, and one fact 
+#about that city. The keys for each city’s dictionary should be something like 
+#country, population, and fact. Print the name of each city and all of the infor
+#mation you have stored about it
+cities = {
+    'Bangalore': {
+        'country': 'India',
+        'population': 13600000,
+        'fact': 'Known as the Silicon Valley of India',
+    },
+    'Washington': {
+        'country': 'USA',
+        'population': 700000,
+        'fact': 'Home to the White House',
+    },
+    'Berlin': {
+        'country': 'Germany',
+        'population': 3700000,
+        'fact': 'Has more bridges than Venice',
+    },
+}
+for city, info in cities.items():
+    print(f"The city is {city}:")
+    for key, value in info.items():
+        print(f"{key.title()}: {value}")
+    print()
