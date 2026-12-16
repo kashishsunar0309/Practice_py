@@ -13,3 +13,18 @@ for name,places in favorite_place.items():
     
     for place in places:
         print(f'\t {place}')
+
+#6-10. Favorite Numbers: Modify your program from Exercise 6-2 (page 98) so 
+#each person can have more than one favorite number. Then print each person’s 
+#name along with their favorite numbers.
+favorite_number = {
+    "kashish": [3,4],
+    "kripesh": [7,9],
+    "roshan": [10,23],
+    "deepson":[18,34],
+    "haaland": [9,67],
+}
+#for number in favorite_number:
+#    print(number, favorite_number[number])
+for name, number in favorite_number.items():
+    print(f"{name.title()}'s favorite number is {number}.")
