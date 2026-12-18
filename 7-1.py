@@ -23,3 +23,14 @@ if number % 10 == 0:
     print(f"{number} is a multiple of 10.")
 else:
     print(f"{number} is not a multiple of 10.")
+    
+#7-4. Pizza Toppings: Write a loop that prompts the user to enter a series of 
+#pizza toppings until they enter a 'quit' value. As they enter each topping, print 
+#a message saying you’ll add that topping to their pizza.
+prompt = "Which pizza topping do you want, sir? (type 'quit' to finish): "
+message = ''
+
+while message != 'quit':
+    message = input(prompt)
+    if message != 'quit':
+        print(f"I'll add {message} to your pizza.")
