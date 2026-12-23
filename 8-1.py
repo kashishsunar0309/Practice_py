@@ -53,3 +53,19 @@ def describe_city(city, country="USA"):
 describe_city("Chicago")                        # uses the default country
 describe_city("Bangalore", "India")             # positional arguments
 describe_city(city="Berlin", country="Germany") # keyword arguments
+
+
+
+"""8-6. City Names: Write a function called city_country() that takes in the name 
+of a city and its country. The function should return a string formatted like this:
+"Santiago, Chile"
+Call your function with at least three city-country pairs, and print the values 
+that are returned."""
+def city_country(city, country):
+    """Return a string in the form 'City, Country'."""
+    return f"{city}, {country}"
+
+
+print(city_country("Santiago", "Chile"))
+print(city_country("Kathmandu", "Nepal"))
+print(city_country("Reykjavik", "Iceland"))
