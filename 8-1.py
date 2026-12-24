@@ -89,3 +89,24 @@ def make_album(artist_name, album_title, num_songs=None):
 print(make_album("yama", "Amma", 10))
 print(make_album("carry-minati", "vardan"))
 print(make_album("unforgettable", "french-montana", 3))
+
+"""8-8. User Albums: Start with your program from Exercise 8-7. Write a while 
+loop that allows users to enter an album’s artist and title. Once you have that 
+information, call make_album() with the user’s input and print the dictionary 
+that’s created. Be sure to include a quit value in the while loop."""
+def make_album_1(artist_name, album_title):
+    album = {"artist_name": artist_name, "album_title": album_title}
+    return album
+
+while True:
+    print("+++++Please Enter the  Artist & Albums & num_songs+++++")
+    print("(Enter the (q) to quite the program)")
+    artist_name = input("Enter a Artist_name::")
+    if artist_name == 'q':
+        break
+    album_title = input('Enter a Album_name: ')
+    if album_title == 'q':
+        break
+
+    formatted_answer = make_album_1(artist_name, album_title)
+    print(formatted_answer)
