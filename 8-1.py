@@ -110,3 +110,12 @@ while True:
 
     formatted_answer = make_album_1(artist_name, album_title)
     print(formatted_answer)
+    
+#8-9. Messages: Make a list containing a series of short text messages. Pass the 
+#list to a function called show_messages(), which prints each text message.
+def show_messages(messages):
+    for message in messages:
+        print(message)
+
+text_message = ["Hello i love computer","Hello I love programming","Hello I love Cybersecurity"]
+show_messages(text_message)
