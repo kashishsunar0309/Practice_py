@@ -55,3 +55,24 @@ def make_sandwich(*items):
 make_sandwich("turkey")
 make_sandwich("ham", "cheese", "lettuce", "tomato")
 make_sandwich("roast beef", "swiss", "onion", "mustard", "pickles", "sprouts")
+
+
+#8-13. User Profile: Start with a copy of user_profile.py from page 148. Build a 
+#profile of yourself by calling build_profile(), using your first and last names 
+#and three other key-value pairs that describe you.
+# 8-13. User Profile
+def build_profile(first, last, **user_info):
+    """Build a dictionary containing everything we know about a user."""
+    profile = {}
+    profile['first_name'] = first
+    profile['last_name'] = last
+    for key, value in user_info.items():
+        profile[key] = value
+    return profile
+
+# Replace these with your own first name, last name, and details
+my_profile = build_profile('ada', 'lovelace',
+                           location='london',
+                           field='mathematics',
+                           hobby='chess')
+print(my_profile)
